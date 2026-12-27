@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-hidden="true">
+  <rect width="360" height="240" rx="12" fill="#131318"/>
+  <rect x="36" y="96" width="288" height="48" rx="24" stroke="#B4B8C5" stroke-width="2"/>
+  <path d="M56 120c14-16 14 16 28 0s14 16 28 0 14 16 28 0 14 16 28 0 14 16 28 0 14 16 28 0 14 16 28 0 14 16 28 0" stroke="#29ABE2" stroke-width="3" fill="none"/>
+  <circle cx="52" cy="120" r="9" fill="#F58220"/>
+  <circle cx="308" cy="120" r="9" fill="#7B3FE4"/>
+  <text x="36" y="74" fill="#B4B8C5" font-family="Montserrat, sans-serif" font-size="12" letter-spacing="2">COMPOUNDING</text>
+  <text x="36" y="188" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="20">Resin in. Spec out.</text>
+</svg>
